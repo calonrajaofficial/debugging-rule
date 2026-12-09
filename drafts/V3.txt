@@ -1,0 +1,1 @@
+Write down the three assumptions your fix relies on, then test the one you are most certain of first — it is almost always the wrong one.

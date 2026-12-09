@@ -1,0 +1,1 @@
+A bug that only shows under load is a race until proven otherwise: serialize the suspect path, and if the bug vanishes, you have found it.

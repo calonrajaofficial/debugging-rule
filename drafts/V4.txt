@@ -1,0 +1,1 @@
+When the bug only appears on their machine, diff the environments first — versions, variables, data — before you diff the code.

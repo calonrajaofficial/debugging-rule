@@ -1,0 +1,1 @@
+If you cannot reproduce a bug, freeze its inputs — seed, clock, and order — then replay the exact failing run before you change a single line.

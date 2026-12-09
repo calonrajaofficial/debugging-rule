@@ -1,0 +1,1 @@
+Before theorizing, bisect: find the last commit where it worked, and the bug is hiding somewhere in the diff since then.
